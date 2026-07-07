@@ -1,0 +1,14 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Build output
+out/
+*.class
+
+# Temporary/local dependency folders
+lib/
+
+# Runtime data files are created automatically by FileManager
+user_data.txt
+transactions.txt
